@@ -1,6 +1,13 @@
 # European Law Lookup
 
 [![OpenSSF Best Practices](https://bestpractices.dev/projects/14808/badge)](https://bestpractices.dev/projects/14808)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![Obsidian](https://img.shields.io/badge/Obsidian-v1.8.7%2B-7C3AED?logo=obsidian&logoColor=white)
+![Community Plugin](https://img.shields.io/badge/Community_Plugin-Published-7C3AED?logo=obsidian&logoColor=white)
+![version](https://img.shields.io/github/v/release/GammaFunds/European-Law-Lookup?label=version)
+![downloads](https://img.shields.io/github/downloads/GammaFunds/European-Law-Lookup/total?label=downloads)
+![stars](https://img.shields.io/github/stars/GammaFunds/European-Law-Lookup?logo=github)
+![license](https://img.shields.io/github/license/GammaFunds/European-Law-Lookup)
 
 **European Law Lookup** brings legal text from the European Union, Germany, Austria, Switzerland, Spain, Finland, Italy, and the Netherlands into Obsidian.
 
